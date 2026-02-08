@@ -1,0 +1,37 @@
+.cards{
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+
+}
+
+
+
+.card {
+	display: flex;
+	justify-content: center;
+	flex-direction: column;
+	border-radius: 6px;
+	margin-top: 30px;
+	margin: 30px;
+	box-shadow: 5px 5px 9px #6594B1;
+	opacity: 5px;
+	padding: 3px;
+	padding-bottom: auto;
+	padding-top: 20px;
+	flex-basis: 300px;
+	align-items: center;
+	background-color: #F9F3EF;
+}
+
+.card img {
+	width: 190px;
+	border-radius: 6px;
+}
+
+.card h3{
+	 font-size: 20px;
+	 color: #D97D55;
+	 font-family:"Playfair Display", serif;
+	 font-weight: bolder;
+}
